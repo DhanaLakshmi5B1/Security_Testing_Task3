@@ -1,0 +1,27 @@
+SECURITY TESTING REPORT
+
+Application Tested: https://demo.testfire.net/
+
+1. SQL Injection Test
+
+Test Input:
+' OR '1'='1
+
+Result:
+The application was tested for SQL Injection vulnerability by entering malicious input in login fields.
+
+Mitigation:
+Use prepared statements and input validation to prevent SQL Injection attacks.
+
+-------------------------------------
+
+2. Cross-Site Scripting (XSS) Test
+
+Test Input:
+<script>alert("XSS")</script>
+
+Result:
+The application was tested for XSS vulnerability by inserting JavaScript code into input fields.
+
+Mitigation:
+Use proper input sanitization and output encoding.
