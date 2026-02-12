@@ -1,27 +1,91 @@
-# CODTECH Internship - Task 3
+# Security-_Testing
 
-## Intern Details
-Name: Kandepu Dhanalakshmi
-Intern ID: [Your ID]
-Domain: Software Testing
-Organization: CODTECH IT SOLUTIONS
-Duration: 4 Weeks
-Mentor: [Mentor Name]
+"Company": CODETECH IT SOLUTIONS
 
-## Task Name
+"Name": Kandepu Dhanalakshmi
+
+"INTERN ID": CTIS5249
+
+"DOMAIN": SOFTWARE TESTING
+
+"DURATION": 4 WEEKS
+
+"MENTOR": NEELAM SANTHOSH
+
+
+PROJECT TITLE:
 Web Application Security Testing
 
-## Description
-This project involves performing security testing on a vulnerable demo web application to identify common vulnerabilities such as SQL Injection and Cross-Site Scripting (XSS).
 
-## Tools Used
-- Google Chrome
-- Demo TestFire Application
-- Manual Testing
+DESCRIPTION:
+This project focuses on conducting basic security testing on a sample 
+web application to identify common vulnerabilities such as SQL Injection 
+and Cross-Site Scripting (XSS).
 
-## Tested Application
+The testing was performed on an intentionally vulnerable demo web application 
+for learning and ethical testing purposes.
+
+
+OBJECTIVE:
+- Identify security vulnerabilities in a web application.
+- Understand common web security risks.
+- Document findings and mitigation strategies.
+
+
+TESTED APPLICATION:
 https://demo.testfire.net/
 
-## Vulnerabilities Tested
+
+TESTING TYPE:
+Manual Security Testing.
+
+
+VULNERABILITIES TESTED:
 1. SQL Injection
 2. Cross-Site Scripting (XSS)
+
+
+TOOLS USED:
+- Web Browser (Google Chrome)
+- Visual Studio Code (for documentation)
+
+
+DELIVERABLES:
+- README.md
+- SECURITY_TESTING_REPORT.txt
+- SQLinjectiontest.png
+- SQLtesting_vulnerable.png
+- XSStest.png
+- XSSresults.png
+
+
+RESULTS:
+The application was found to be vulnerable to SQL Injection and XSS.
+Appropriate mitigation strategies have been documented in the security report.
+
+
+DISCLAIMER:
+This testing was conducted only for educational purposes on a legally permitted demo application.
+
+
+# OUTPUT:
+
+
+SQL_Injection 1
+
+![SQL Injection Test](SQLinjectiontest.png)
+
+
+SQL_Injection 2
+
+![SQL Injection Vulnerable](SQLtesting_vulnerable.png)
+
+
+XSS_Testing 1
+
+![XSS Test](XSStest.png)
+
+
+XSS_Testing 2
+
+![XSS Result](XSSresults.png)
