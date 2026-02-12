@@ -1,27 +1,77 @@
 SECURITY TESTING REPORT
+---------------------------------------------------
 
-Application Tested: https://demo.testfire.net/
+PROJECT NAME: Web Application Security Testing
+TESTED APPLICATION: https://demo.testfire.net/
+TESTING TYPE: Manual Security Testing
+TESTER: Kandepu Dhanalakshmi
+INTERN ID: CTIS5249
+DOMAIN: Software Testing
+ORGANIZATION: CODETECH IT SOLUTIONS
+DATE: 11-02-2026
 
-1. SQL Injection Test
+---------------------------------
+1. SQL INJECTION TEST
+---------------------------------
+
+Description:
+SQL Injection is a security vulnerability that allows attackers 
+to interfere with the queries that an application makes to its database.
+It can allow unauthorized access to sensitive data.
 
 Test Input:
-' OR '1'='1
+Username: admin' OR '1'='1
+Password: admin' OR '1'='1
 
 Result:
-The application was tested for SQL Injection vulnerability by entering malicious input in login fields.
+The application was tested by entering SQL injection payload 
+in the login form. The system responded in a way that indicates 
+improper input handling.
+
+Status:
+VULNERABLE
 
 Mitigation:
-Use prepared statements and input validation to prevent SQL Injection attacks.
+- Use Prepared Statements
+- Implement Parameterized Queries
+- Perform Proper Input Validation
+- Use Stored Procedures
+- Apply Least Privilege Principle
 
--------------------------------------
+---------------------------------
+2. CROSS SITE SCRIPTING (XSS)
+---------------------------------
 
-2. Cross-Site Scripting (XSS) Test
+Description:
+Cross-Site Scripting (XSS) is a vulnerability that allows attackers 
+to inject malicious scripts into web pages viewed by other users.
 
 Test Input:
-<script>alert("XSS")</script>
+<script>alert('XSS')</script>
 
 Result:
-The application was tested for XSS vulnerability by inserting JavaScript code into input fields.
+The JavaScript alert popup was successfully executed,
+indicating that user input was not properly sanitized.
+
+Status:
+VULNERABLE
 
 Mitigation:
-Use proper input sanitization and output encoding.
+- Implement Input Sanitization
+- Use Output Encoding
+- Apply Content Security Policy (CSP)
+- Validate and Filter User Inputs
+
+---------------------------------
+OVERALL CONCLUSION
+---------------------------------
+
+The demo application was found to be vulnerable to both 
+SQL Injection and Cross-Site Scripting (XSS) attacks.
+
+Proper secure coding practices, strong input validation,
+and security mechanisms should be implemented to 
+prevent such vulnerabilities in real-world applications.
+
+This testing was conducted strictly for educational 
+purposes on a legally permitted demo application.
