@@ -10,7 +10,7 @@
 
 "DURATION": 4 WEEKS
 
-"MENTOR": NEELAM SANTHOSH
+"MENTOR": NEELA SANTHOSH
 
 
 PROJECT TITLE:
@@ -89,3 +89,4 @@ XSS_Testing 1
 XSS_Testing 2
 
 ![XSS Result](XSSresults.png)
+
